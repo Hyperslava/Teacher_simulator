@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "be3ce6ba-3ccd-44ed-93b9-fb2853d8b496": {
+      "ProjectGuid": "be3ce6ba-3ccd-44ed-93b9-fb2853d8b496",
+      "DisplayName": "Симулятор учителя",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}
